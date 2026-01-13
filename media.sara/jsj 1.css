@@ -1,0 +1,280 @@
+body {
+background-color:#EFDED4;
+  font-family: "Lato", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+
+
+}
+
+nav {
+  background-color:#fff1e6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+nav img {
+  height: 80px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+   color: #B28FA3;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 10px;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color:  #EFDED4;}
+
+
+.intro {
+  text-align: center;
+  padding: 250px 100px 140px;
+  background-image: url('backgroundimg.jpg'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  color: #fff1e6; 
+  font-size: 50px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6); 
+}
+
+
+.bestsellers {
+  text-align: center;
+  padding: 50px;
+  
+}
+
+.bestseller h2 {
+  font-size: 50px;
+  color: #B28FA3;
+  font-weight: 600;
+  text-align: center;
+  padding: 50px;
+}
+
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+ 
+
+}
+
+.product {
+  background-color:#B28FA3;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  max-width: 300px;
+  height: 300px; 
+  object-fit: cover; 
+  border-radius: 15px;
+  display: block;
+}
+
+.product p {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #fff1e6;
+}
+
+.product span {
+  display: block;
+  font-size: 14px;
+  color: #fff1e6;
+  margin-top: 5px;
+}
+
+/* Footer */
+footer {
+  background-color:#fff1e6;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-radius: 20px 20px 0 0;
+    color: #B28FA3;
+}
+
+ 
+.skincare h1, .makeup h1 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  margin-top: 180px;
+  color:#8F677E;
+
+
+}
+
+
+main{
+ padding-bottom:70px ;
+}
+.intentional-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  background-color: #fff; 
+
+}
+
+.intentional-box {
+  display: flex;
+  width: 90%;
+  max-width: 1200px;
+  height: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.intentional-left, .intentional-right {
+  flex: 1;
+}
+
+.intentional-left {
+  background-color: #f4f2ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  color: #B28FA3;
+}
+
+.intentional-content {
+  max-width: 500px;
+}
+
+.intentional-content h2 {
+  font-size: 36px;
+  font-weight: bold;
+  padding-bottom: 20px;
+  text-transform: lowercase;
+}
+
+.intentional-content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.intentional-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.signature {
+  margin-top:80px;
+  font-style: italic;
+  font-weight: 500;
+  color:#B28FA3;
+}
+
+ .main{
+  padding-top: 120px;
+  background-color: #fff ;
+}
+.about {
+  text-align: center;
+  padding: 250px 100px 140px;
+  background-image: url('rhode4.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff1e6;
+  font-size: 50px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  
+}
+
+ .body {
+  background-image: url('rhode5.jpg');
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-size: cover; /* Ensures the image covers the entire background */
+  background-position: center; /* Centers the image */
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.intro h1 {
+  animation: slideIn 1.5s ease-out;
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.intro h1,
+.about h1 {
+  animation: slideIn 1.5s ease-out;
+}
+
+/* Responsive Design */
+
+
+@media(max-width: 600px){
+  body{
+    display: block;
+  }
+
+}
+
+@media(max-width: 1200px){
+
+
+}
